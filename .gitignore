@@ -1,0 +1,21 @@
+# Python
+__pycache__/
+*.pyc
+*.pyo
+backend/venv/
+backend/users.db
+backend/frontend_dist/
+backend/uploads/
+
+# Environment
+.env
+backend/.env
+
+# Node
+node_modules/
+look-and-try-main/dist/
+
+# IDE
+.vscode/
+.idea/
+*.swp
